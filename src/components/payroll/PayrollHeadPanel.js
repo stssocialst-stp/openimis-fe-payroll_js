@@ -13,7 +13,7 @@ import {
   withModulesManager,
   FormattedMessage,
 } from '@stssocialst-stp/fe-core';
-import AdvancedFiltersDialog from './AdvancedFiltersDialog';
+import { AdvancedFiltersDialog } from "@stssocialst-stp/fe-core";
 import { CLEARED_STATE_FILTER, PAYMENT_METHOD } from '../../constants';
 import PayrollStatusPicker from './PayrollStatusPicker';
 import PaymentMethodPicker from '../../pickers/PaymentMethodPicker';
