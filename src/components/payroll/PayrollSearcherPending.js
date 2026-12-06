@@ -138,7 +138,7 @@ function PayrollSearcherPending({
 
   return (
     <Searcher
-            quickSearch={{ filterKey: "name_Icontains", placeholder: "Pesquisar por nome, código..." }}
+            quickSearch={{ filterKey: "name_Icontains", placeholder: "Pesquisar por nome..." }}
             persistFilters
             searcherKey="payroll_pending"
       module="payroll"

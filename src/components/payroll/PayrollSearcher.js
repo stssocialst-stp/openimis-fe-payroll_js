@@ -180,7 +180,7 @@ function PayrollSearcher({
 
   return (
     <Searcher
-            quickSearch={{ filterKey: "name_Icontains", placeholder: "Pesquisar por nome, código..." }}
+            quickSearch={{ filterKey: "name_Icontains", placeholder: "Pesquisar por nome..." }}
             persistFilters
             searcherKey="payroll_payrolls"
       module="payroll"
