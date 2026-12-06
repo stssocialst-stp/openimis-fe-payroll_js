@@ -8,7 +8,7 @@ import {
 } from '@stssocialst-stp/fe-core';
 import { fetchBenefitConsumptions } from '../../actions';
 import { DEFAULT_PAGE_SIZE, ROWS_PER_PAGE_OPTIONS } from '../../constants';
-import BenefitConsumptionFilter from './BenefitConsumptionFilter';
+import BenefitConsumptionFilter from '../../components/payroll/BenefitConsumptionFilter';
 
 function BenefitConsumptionSearcher({
   fetchBenefitConsumptions,
@@ -81,6 +81,9 @@ function BenefitConsumptionSearcher({
   return (
     <div>
       <Searcher
+            quickSearch={{ filterKey: "search", placeholder: "Pesquisar por nº beneficiário, nome, recibo..." }}
+            persistFilters
+            searcherKey="payroll_benefit_consumption_page"
         module="payroll"
         FilterPane={benefitConsumptionFilter}
         fetch={fetch}

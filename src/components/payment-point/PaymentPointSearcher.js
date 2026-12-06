@@ -144,6 +144,9 @@ function PaymentPointSearcher({
 
   return (
     <Searcher
+            quickSearch={{ filterKey: "name", placeholder: "Pesquisar por nome..." }}
+            persistFilters
+            searcherKey="payroll_payment_points"
       module="payroll"
       FilterPane={paymentPointFilter}
       fetch={fetch}

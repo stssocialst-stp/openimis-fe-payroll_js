@@ -138,6 +138,9 @@ function PayrollSearcherPending({
 
   return (
     <Searcher
+            quickSearch={{ filterKey: "search", placeholder: "Pesquisar por nome, código..." }}
+            persistFilters
+            searcherKey="payroll_pending"
       module="payroll"
       FilterPane={payrollFilter}
       fetch={fetch}

@@ -198,6 +198,9 @@ function BenefitConsumptionSearcher({
       </div>
       <div>
         <Searcher
+            quickSearch={{ filterKey: "search", placeholder: "Pesquisar por nº beneficiário, nome, recibo..." }}
+            persistFilters
+            searcherKey="payroll_benefit_consumption"
           module="payroll"
           FilterPane={!isPayrollFromFailedInvoices && benefitConsumptionFilter}
           fetch={fetch}

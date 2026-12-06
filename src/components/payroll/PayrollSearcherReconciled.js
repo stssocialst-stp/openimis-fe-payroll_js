@@ -138,6 +138,9 @@ function PayrollSearcherReconciled({
 
   return (
     <Searcher
+            quickSearch={{ filterKey: "search", placeholder: "Pesquisar por nome, código..." }}
+            persistFilters
+            searcherKey="payroll_reconciled"
       module="payroll"
       FilterPane={payrollFilter}
       fetch={fetch}
